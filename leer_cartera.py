@@ -20,3 +20,13 @@ print(resumen)
 # 5. Guardar el resultado en un Excel nuevo
 resumen.to_excel("resumen_por_fondo.xlsx", index=False)
 print("\nListo: se creó resumen_por_fondo.xlsx")
+
+#Ejercicio 1 valor total po tipo de instrumento
+valor_por_tipo =cartera.groupby("tipo")["valor"].sum()
+print("\n Valor total por tipo de instrumento:")
+print(valor_por_tipo)
+
+#Ejercicio 2 Cuantas posiciones estan en UF y en clp
+posiciones_por_moneda = cartera["moneda"].value_counts()
+print("\nposiciones por tipo de moneda")
+print(posiciones_por_moneda)
